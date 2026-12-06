@@ -15,34 +15,24 @@ A backend application built using Java and Spring Boot to manage patient informa
 ## Project Structure
 
 ```text
-patient-management/
-│
-├── patient-service/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/
-│   │   │   │   └── com/company/patientservice/
-│   │   │   │       ├── model/
-│   │   │   │       │   └── Patient.java
-│   │   │   │       │
-│   │   │   │       ├── repository/
-│   │   │   │       │   └── PatientRepository.java
-│   │   │   │       │
-│   │   │   │       └── PatientServiceApplication.java
-│   │   │   │
-│   │   │   └── resources/
-│   │   │       ├── application.properties
-│   │   │       └── data.sql
-│   │   │
-│   │   └── test/
-│   │
-│   ├── pom.xml
-│   ├── mvnw
-│   └── README.md
-│
-├── .gitattributes
-├── .gitignore
-└── README.md
+patient-service/
+└── src/
+    └── main/
+        ├── java/com/company/patientservice/
+        │   ├── dto/
+        │   │   └── PatientResponseDTO.java
+        │   ├── mapper/
+        │   │   └── PatientMapper.java
+        │   ├── model/
+        │   │   └── Patient.java
+        │   ├── repository/
+        │   │   └── PatientRepository.java
+        │   ├── service/
+        │   │   └── PatientService.java
+        │   └── PatientServiceApplication.java
+        └── resources/
+            ├── application.properties
+            └── data.sql
 ```
 
 ## Current Implementation
@@ -107,7 +97,7 @@ The project will progressively introduce the following backend concepts:
 - [x] H2 database configuration
 - [x] Sample patient seed data
 - [x] Patient repository layer
-- [ ] Patient service layer
+- [x] Patient service layer
 - [ ] REST API controllers
 - [ ] Request validation
 - [ ] Global exception handling
