@@ -23,6 +23,11 @@ patient-management/
 │   │   │   ├── java/
 │   │   │   │   └── com/company/patientservice/
 │   │   │   │       ├── model/
+│   │   │   │       │   └── Patient.java
+│   │   │   │       │
+│   │   │   │       ├── repository/
+│   │   │   │       │   └── PatientRepository.java
+│   │   │   │       │
 │   │   │   │       └── PatientServiceApplication.java
 │   │   │   │
 │   │   │   └── resources/
@@ -32,7 +37,8 @@ patient-management/
 │   │   └── test/
 │   │
 │   ├── pom.xml
-│   └── mvnw
+│   ├── mvnw
+│   └── README.md
 │
 ├── .gitattributes
 ├── .gitignore
@@ -100,7 +106,7 @@ The project will progressively introduce the following backend concepts:
 - [x] Patient entity and JPA persistence
 - [x] H2 database configuration
 - [x] Sample patient seed data
-- [ ] Patient repository layer
+- [x] Patient repository layer
 - [ ] Patient service layer
 - [ ] REST API controllers
 - [ ] Request validation
